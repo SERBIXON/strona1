@@ -1,0 +1,143 @@
+@import './markdown.css';
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html.dark {
+  background: rgb(21, 21, 21);
+  color-scheme: dark;
+}
+
+#nprogress {
+  pointer-events: none;
+}
+.menu {
+  background-color: rgb(1, 12, 31);
+}
+#nprogress .bar {
+  background: rgb(13, 148, 136);
+  opacity: 0.75;
+  position: fixed;
+  z-index: 1031;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.archDom {
+  color: rgb(255, 255, 255);
+}
+/* kod do podstron: */
+.subpages {
+  margin-top: 40px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.subpages h2 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+.subpages ul {
+  list-style: none;
+  padding: 0;
+}
+.subpages li {
+  margin: 8px 0;
+}
+.subpages a {
+  text-decoration: none;
+  color: #0077ff;
+  font-weight: bold;
+}
+.subpages a:hover {
+  text-decoration: underline;
+}
+
+.page {
+  padding: 20px;
+}
+.page h1 {
+  font-size: 2rem;
+}
+.page p {
+  font-size: 1rem;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  box-sizing: border-box;
+}
+
+.menu-left {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.menu-right {
+  margin-left: auto;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Wycentrowanie napisu "architektura domów" */
+.archDom {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.page-content,
+main,
+.wrapper,
+.container {
+  padding-top: 100px; /* odstęp żeby menu nic nie zasłaniało */
+}
+
+.domPrzestronny {
+  width: 60%;
+  height: 80%;
+}
+
+.obrazek2 {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* wysokość całego ekranu */
+  overflow: hidden;
+}
+
+.obrazek2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* obrazek wypełnia całą sekcję bez zniekształceń */
+  display: block;
+}
+
+.overlay-text {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  position: absolute;
+  top: 40%; /* wyśrodkowanie pionowe */
+  left: 50%; /* wyśrodkowanie poziome */
+  transform: translate(-50%, -50%);
+  color: rgb(241, 255, 112);
+  text-align: center;
+  max-width: 80%;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.7);
+}
+
+.overlay-text h2,
+.overlay-text h3,
+.overlay-text p {
+  margin: 5px 0;
+}
